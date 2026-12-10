@@ -31,6 +31,18 @@
       "sha256": "8371233fc7028e8fde7836a72fd7c7b38e017073d3a0f628ee6fe671abfc966f",
       "notes": "المتجر نفسه",
       "self": true
+    },
+    {
+      "kind": "apk",
+      "category": "players",
+      "name": "Televizo",
+      "package": "com.ottplay.ottplay",
+      "versionCode": 516,
+      "versionName": "1.9.7.46-g",
+      "size": 26998624,
+      "url": "https://raw.githubusercontent.com/johnhero7j-dot/john-store/main/apks/com.ottplay.ottplay.apk",
+      "sha256": "39b213ef97f5640d559cced080c53145a30b3d465d6f516ca341a60ae65bd1ba",
+      "notes": "مشغل قوائم IPTV: روابط M3U وحسابات Xtream"
     }
   ]
 }
