@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "sections": [
+    {
+      "id": "launchers",
+      "name": "اللانشرات"
+    },
+    {
+      "id": "players",
+      "name": "المشغلات"
+    },
+    {
+      "id": "tools",
+      "name": "أدوات"
+    },
+    {
+      "id": "files",
+      "name": "ملفات"
+    }
+  ],
+  "items": [
+    {
+      "kind": "apk",
+      "category": "tools",
+      "name": "John Store",
+      "package": "com.john.store",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "size": 70517,
+      "url": "https://raw.githubusercontent.com/johnhero7j-dot/john-store/main/apks/com.john.store.apk",
+      "sha256": "28b4e87d42fb9a58418dff6f61fdf9c7cbfc8281f0d7420ccb9afde784d594ad",
+      "notes": "المتجر نفسه",
+      "self": true
+    }
+  ]
+}
