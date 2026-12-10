@@ -24,11 +24,11 @@
       "category": "tools",
       "name": "John Store",
       "package": "com.john.store",
-      "versionCode": 2,
-      "versionName": "1.1",
-      "size": 70517,
+      "versionCode": 3,
+      "versionName": "1.2",
+      "size": 78709,
       "url": "https://raw.githubusercontent.com/johnhero7j-dot/john-store/main/apks/com.john.store.apk",
-      "sha256": "28b4e87d42fb9a58418dff6f61fdf9c7cbfc8281f0d7420ccb9afde784d594ad",
+      "sha256": "8371233fc7028e8fde7836a72fd7c7b38e017073d3a0f628ee6fe671abfc966f",
       "notes": "المتجر نفسه",
       "self": true
     }
